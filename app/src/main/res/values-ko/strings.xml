@@ -1,0 +1,234 @@
+<resources>
+    <string name="app_name">Coordinates</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">대시보드</string>
+    <string name="nav_weather">날씨</string>
+    <string name="nav_compass">나침반</string>
+    <string name="nav_settings">설정</string>
+
+    <!-- Units -->
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_mph">mph</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_knots">kt</string>
+    <string name="unit_meters">m</string>
+    <string name="unit_feet">ft</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+    <string name="coord_format_dd">DD</string>
+    <string name="coord_format_dms">DMS</string>
+
+    <!-- Permissions & GPS Status -->
+    <string name="permission_title">위치 접근 권한 필요</string>
+    <string name="permission_description">Coordinates는 실시간 속도, 좌표 및 고도를 측정하기 위해 정확한 위치 권한이 필요합니다.</string>
+    <string name="permission_grant_button">위치 권한 허용</string>
+    <string name="permission_denied_hint">실시간 GPS 측정에는 위치 권한이 필요합니다. 시스템 설정에서 허용해 주세요.</string>
+    <string name="open_settings">설정 열기</string>
+    <string name="gps_searching">GPS 신호 검색 중…</string>
+    <string name="gps_locked">GPS 수신됨</string>
+    <string name="gps_accuracy_value">±%1$s</string>
+    <string name="gps_paused">추적 일시중지됨</string>
+    <string name="weak_gps_signal_warning">실내 또는 위성 신호 약함</string>
+
+    <!-- Background Service -->
+    <string name="bg_service_label">백그라운드 서비스</string>
+    <string name="bg_service_active">백그라운드 실행 중</string>
+    <string name="bg_service_off">꺼짐</string>
+    <string name="bg_service_description">앱이 백그라운드에 있거나 화면이 꺼져 있어도 GPS 속도 및 고도 추적을 유지합니다.</string>
+    <string name="bg_service_start">백그라운드 시작</string>
+    <string name="bg_service_stop">백그라운드 중지</string>
+    <string name="notification_channel_name">백그라운드 위치 추적</string>
+    <string name="notification_channel_desc">백그라운드 추적 중 실시간 속도, 고도 및 좌표를 표시합니다.</string>
+    <string name="notification_title_active">Coordinates 백그라운드 추적 중</string>
+    <string name="notification_waiting_fix">GPS 신호 대기 중…</string>
+    <string name="notification_body_format">속도: %1$s • 고도: %2$s\n%3$s</string>
+    <string name="notification_action_stop">중지</string>
+
+    <!-- Speedometer & Dashboard -->
+    <string name="speed_label">현재 속도</string>
+    <string name="max_speed_label">최고 속도</string>
+    <string name="avg_speed_label">평균 속도</string>
+    <string name="heading_label">방향</string>
+    <string name="reset_trip">기록 초기화</string>
+    <string name="trip_reset_done">주행 통계 및 고도 차트가 초기화되었습니다</string>
+
+    <!-- Coordinates -->
+    <string name="coordinates_title">좌표</string>
+    <string name="latitude_label">위도</string>
+    <string name="longitude_label">경도</string>
+    <string name="altitude_label">고도</string>
+    <string name="course_label">GPS 진행 방향</string>
+    <string name="copy_coordinates">좌표 복사</string>
+    <string name="coordinates_copied">좌표가 클립보드에 복사되었습니다</string>
+    <string name="no_fix_placeholder">—</string>
+
+    <!-- Altitude Chart -->
+    <string name="altitude_chart_title">고도 프로필</string>
+    <string name="altitude_min_label">최저</string>
+    <string name="altitude_max_label">최고</string>
+    <string name="altitude_gain_label">누적 상승</string>
+    <string name="altitude_samples_count">%1$d개</string>
+    <string name="altitude_empty_hint">GPS 고도 샘플 대기 중…</string>
+    <string name="altitude_scrub_hint">차트를 드래그하여 지점별 고도를 확인하세요</string>
+
+    <!-- Compass -->
+    <string name="compass_title">정밀 나침반</string>
+    <string name="compass_magnetic_heading">자북 방위각</string>
+    <string name="compass_gps_course">GPS 진행 방향</string>
+    <string name="compass_accuracy_label">센서 정확도</string>
+    <string name="compass_accuracy_high">높음</string>
+    <string name="compass_accuracy_medium">보통</string>
+    <string name="compass_accuracy_low">낮음 — 보정 필요</string>
+    <string name="compass_accuracy_unreliable">신뢰할 수 없음 — 보정</string>
+    <string name="compass_accuracy_unavailable">자기장 센서 없음</string>
+    <string name="compass_calibration_tip">금속이나 자석에서 떨어져 휴대폰을 8자 모양으로 흔들어 보정하세요.</string>
+    <string name="compass_sensor_unavailable_desc">이 기기에는 자기장 센서가 없습니다. 이동 시 GPS 방향이 표시됩니다.</string>
+    <string name="compass_tilt_label">기울기 (피치 / 롤)</string>
+    <string name="compass_mode_compass">나침반</string>
+    <string name="compass_mode_level">수평계</string>
+    <string name="level_title">정밀 수평계</string>
+    <string name="level_status_flat">수평</string>
+    <string name="level_status_tilted">기울어짐</string>
+    <string name="level_pitch_label">전후 기울기 (피치)</string>
+    <string name="level_roll_label">좌우 기울기 (롤)</string>
+    <string name="level_total_tilt_label">총 기울기</string>
+    <string name="level_zero_button">영점 보정</string>
+    <string name="level_reset_button">초기화</string>
+    <string name="level_zero_active_hint">상대 영점 기준 활성화됨</string>
+    <string name="level_sensor_unavailable_desc">이 기기에서는 기울기 센서를 사용할 수 없습니다.</string>
+    <string name="cd_spirit_level">기울기 %1$s 표시 수평계</string>
+    <string name="cardinal_n">북</string>
+    <string name="cardinal_ne">북동</string>
+    <string name="cardinal_e">동</string>
+    <string name="cardinal_se">남동</string>
+    <string name="cardinal_s">남</string>
+    <string name="cardinal_sw">남서</string>
+    <string name="cardinal_w">서</string>
+    <string name="cardinal_nw">북서</string>
+
+    <!-- Settings -->
+    <string name="settings_title">설정</string>
+    <string name="settings_appearance_section">화면 스타일</string>
+    <string name="theme_mode_label">테마 모드</string>
+    <string name="theme_system">시스템</string>
+    <string name="theme_light">라이트</string>
+    <string name="theme_dark">다크</string>
+    <string name="theme_style_label">테마 스타일</string>
+    <string name="theme_style_one_ui">One UI 9</string>
+    <string name="theme_style_material_you">Material You</string>
+    <string name="theme_style_one_ui_desc">Samsung One UI 9 스타일: 플로팅 글래스 내비게이션과 입체감 있는 스퀘어클 카드.</string>
+    <string name="theme_style_material_you_desc">배경화면에서 추출한 Google Material You(Monet) 다이내믹 컬러(Android 12+).</string>
+    <string name="settings_language_section">언어</string>
+    <string name="language_system">시스템 기본값</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zh_tw">繁體中文</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_es">Español</string>
+    <string name="language_ar">العربية</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_pt">Português</string>
+    <string name="language_it">Italiano</string>
+    <string name="settings_units_section">측정 단위</string>
+    <string name="speed_unit_label">속도 단위</string>
+    <string name="altitude_unit_label">고도 단위</string>
+    <string name="coordinate_format_label">좌표 형식</string>
+    <string name="coord_dd_full">십진법 (DD)</string>
+    <string name="coord_dms_full">도분초 (DMS)</string>
+    <string name="settings_tracking_section">위치 및 화면</string>
+    <string name="keep_screen_on_label">화면 항상 켜기</string>
+    <string name="keep_screen_on_desc">대시보드를 보는 동안 화면이 자동으로 꺼지지 않도록 합니다.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_speedometer">속도계 %1$s 표시 중</string>
+    <string name="cd_compass">나침반 %1$s 방향</string>
+    <string name="cd_altitude_chart">고도 프로필 차트</string>
+    <string name="cd_copy_coords">좌표 복사</string>
+    <string name="cd_reset_trip">주행 통계 초기화</string>
+
+    <!-- Weather -->
+    <string name="weather_title">날씨</string>
+    <string name="weather_today_label">오늘의 날씨</string>
+    <string name="weather_current_location">현재 위치</string>
+    <string name="weather_temporary_city_badge">일회성 보기 · 저장 안 됨</string>
+    <string name="weather_back_to_gps">내 위치</string>
+    <string name="weather_search_hint">도시 검색 (일회성 보기)…</string>
+    <string name="weather_search_button">검색</string>
+    <string name="weather_searching_cities">도시 검색 중…</string>
+    <string name="weather_no_cities_found">일치하는 도시를 찾을 수 없습니다</string>
+    <string name="weather_feels_like">체감 %1$s</string>
+    <string name="weather_high_low">최고 %1$s  최저 %2$s</string>
+    <string name="weather_humidity_label">습도</string>
+    <string name="weather_wind_label">바람</string>
+    <string name="weather_uv_label">자외선</string>
+    <string name="weather_pressure_label">기압</string>
+    <string name="weather_sunrise_sunset">일출 / 일몰</string>
+    <string name="weather_hourly_title">시간별 예보</string>
+    <string name="weather_hourly_subtitle">향후 24시간</string>
+    <string name="weather_daily_title">장기 예보</string>
+    <string name="weather_days_count">%1$d일</string>
+    <string name="weather_days_range_hint">범위: 15–40일</string>
+    <string name="weather_today_day">오늘</string>
+    <string name="weather_extended_outlook_badge">장기 전망 (17일차 이후)</string>
+    <string name="weather_loading">실시간 날씨 불러오는 중…</string>
+    <string name="weather_error_fetch">날씨 데이터를 불러올 수 없습니다. 연결 상태를 확인 후 다시 시도하세요.</string>
+    <string name="weather_retry">다시 시도</string>
+    <string name="weather_need_location_title">위치 또는 도시 필요</string>
+    <string name="weather_need_location_desc">현재 위치 날씨를 보려면 위치를 활성화하거나 위에서 도시를 검색하세요.</string>
+    <string name="weather_temp_unit_label">온도 단위</string>
+    <string name="cd_refresh_weather">날씨 새로고침</string>
+    <string name="cd_search_city">도시 검색</string>
+    <string name="cd_clear_search">검색 지우기</string>
+
+    <!-- WMO Weather Conditions -->
+    <string name="wmo_clear">맑음</string>
+    <string name="wmo_mainly_clear">대체로 맑음</string>
+    <string name="wmo_partly_cloudy">구름 조금</string>
+    <string name="wmo_overcast">흐림</string>
+    <string name="wmo_fog">안개</string>
+    <string name="wmo_drizzle">이슬비</string>
+    <string name="wmo_freezing_drizzle">어는 이슬비</string>
+    <string name="wmo_rain_light">약한 비</string>
+    <string name="wmo_rain_moderate">비</string>
+    <string name="wmo_rain_heavy">폭우</string>
+    <string name="wmo_freezing_rain">어는 비</string>
+    <string name="wmo_snow_light">약한 눈</string>
+    <string name="wmo_snow_moderate">눈</string>
+    <string name="wmo_snow_heavy">폭설</string>
+    <string name="wmo_showers">소나기</string>
+    <string name="wmo_snow_showers">소낙눈</string>
+    <string name="wmo_thunderstorm">뇌우</string>
+    <string name="wmo_unknown">변덕스러움</string>
+
+    <!-- Speed Range, Speed Chart & Chart Recording -->
+    <string name="speed_dial_range_label">계기판 범위</string>
+    <string name="speed_chart_title">속도 프로필</string>
+    <string name="speed_current_label">현재</string>
+    <string name="speed_chart_empty_hint">GPS 속도 샘플 대기 중…</string>
+    <string name="speed_chart_paused_hint">차트 기록이 꺼져 있습니다. 위에서 켜면 속도가 기록됩니다.</string>
+    <string name="altitude_chart_paused_hint">차트 기록이 꺼져 있습니다. 위에서 켜면 고도가 기록됩니다.</string>
+    <string name="speed_scrub_hint">차트를 드래그하여 지점별 속도를 확인하세요</string>
+    <string name="chart_recording_label">속도 및 고도 차트 기록</string>
+    <string name="chart_recording_active">기록 중</string>
+    <string name="chart_recording_paused">일시정지</string>
+    <string name="cd_speed_chart">속도 프로필 차트</string>
+
+    <!-- Environment Sensors (Decibel, Barometer, Thermometer) -->
+    <string name="env_sensors_title">환경 센서</string>
+    <string name="decibel_label">소음 측정기</string>
+    <string name="barometer_label">기압계</string>
+    <string name="thermometer_label">온도계</string>
+    <string name="sensor_not_supported">지원되지 않음</string>
+    <string name="sensor_reading">측정 중…</string>
+    <string name="decibel_unit">dB</string>
+    <string name="barometer_unit">hPa</string>
+    <string name="decibel_grant_mic">마이크 권한 허용</string>
+    <string name="decibel_mic_denied">마이크 권한 필요</string>
+    <string name="decibel_level_quiet">조용함</string>
+    <string name="decibel_level_normal">보통</string>
+    <string name="decibel_level_loud">시끄러움</string>
+    <string name="decibel_level_very_loud">매우 시끄러움</string>
+</resources>

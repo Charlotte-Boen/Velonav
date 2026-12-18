@@ -1,0 +1,234 @@
+<resources>
+    <string name="app_name">Coordinates</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">ダッシュボード</string>
+    <string name="nav_weather">天気</string>
+    <string name="nav_compass">コンパス</string>
+    <string name="nav_settings">設定</string>
+
+    <!-- Units -->
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_mph">mph</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_knots">kt</string>
+    <string name="unit_meters">m</string>
+    <string name="unit_feet">ft</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+    <string name="coord_format_dd">DD</string>
+    <string name="coord_format_dms">DMS</string>
+
+    <!-- Permissions & GPS Status -->
+    <string name="permission_title">位置情報へのアクセスが必要です</string>
+    <string name="permission_description">Coordinates は速度、座標、高度をリアルタイムで測定するために正確な位置情報の許可が必要です。</string>
+    <string name="permission_grant_button">位置情報を許可</string>
+    <string name="permission_denied_hint">リアルタイムGPS計測には位置情報の許可が必要です。システム設定から有効にしてください。</string>
+    <string name="open_settings">設定を開く</string>
+    <string name="gps_searching">GPS信号を検索中…</string>
+    <string name="gps_locked">GPS測位完了</string>
+    <string name="gps_accuracy_value">±%1$s</string>
+    <string name="gps_paused">計測一時停止</string>
+    <string name="weak_gps_signal_warning">屋内または衛星信号が弱い状態</string>
+
+    <!-- Background Service -->
+    <string name="bg_service_label">バックグラウンド計測</string>
+    <string name="bg_service_active">バックグラウンド稼働中</string>
+    <string name="bg_service_off">オフ</string>
+    <string name="bg_service_description">アプリがバックグラウンドにある時や画面消灯中もGPS速度・高度の計測を継続します。</string>
+    <string name="bg_service_start">バックグラウンド開始</string>
+    <string name="bg_service_stop">バックグラウンド停止</string>
+    <string name="notification_channel_name">バックグラウンド位置情報計測</string>
+    <string name="notification_channel_desc">バックグラウンド計測中の速度・高度・座標をリアルタイム表示します。</string>
+    <string name="notification_title_active">Coordinates バックグラウンド計測中</string>
+    <string name="notification_waiting_fix">GPS信号を待機中…</string>
+    <string name="notification_body_format">速度: %1$s • 高度: %2$s\n%3$s</string>
+    <string name="notification_action_stop">停止</string>
+
+    <!-- Speedometer & Dashboard -->
+    <string name="speed_label">現在の速度</string>
+    <string name="max_speed_label">最高速度</string>
+    <string name="avg_speed_label">平均速度</string>
+    <string name="heading_label">方位</string>
+    <string name="reset_trip">トリップをリセット</string>
+    <string name="trip_reset_done">走行統計と高度グラフを消去しました</string>
+
+    <!-- Coordinates -->
+    <string name="coordinates_title">座標</string>
+    <string name="latitude_label">緯度</string>
+    <string name="longitude_label">経度</string>
+    <string name="altitude_label">高度</string>
+    <string name="course_label">GPS進行方向</string>
+    <string name="copy_coordinates">座標をコピー</string>
+    <string name="coordinates_copied">座標をクリップボードにコピーしました</string>
+    <string name="no_fix_placeholder">—</string>
+
+    <!-- Altitude Chart -->
+    <string name="altitude_chart_title">高度推移グラフ</string>
+    <string name="altitude_min_label">最低</string>
+    <string name="altitude_max_label">最高</string>
+    <string name="altitude_gain_label">累計上昇</string>
+    <string name="altitude_samples_count">%1$d 点</string>
+    <string name="altitude_empty_hint">GPS高度データを待機中…</string>
+    <string name="altitude_scrub_hint">グラフ上をドラッグして詳細を確認</string>
+
+    <!-- Compass -->
+    <string name="compass_title">高精度コンパス</string>
+    <string name="compass_magnetic_heading">磁北方位角</string>
+    <string name="compass_gps_course">GPS進行方向</string>
+    <string name="compass_accuracy_label">センサー精度</string>
+    <string name="compass_accuracy_high">高</string>
+    <string name="compass_accuracy_medium">中</string>
+    <string name="compass_accuracy_low">低 — 較正が必要</string>
+    <string name="compass_accuracy_unreliable">不安定 — 較正してください</string>
+    <string name="compass_accuracy_unavailable">磁気センサーなし</string>
+    <string name="compass_calibration_tip">金属や磁石から離れ、端末を8の字に動かしてコンパスを較正してください。</string>
+    <string name="compass_sensor_unavailable_desc">この端末には磁気センサーがありません。移動中はGPS進行方向を表示します。</string>
+    <string name="compass_tilt_label">傾き（ピッチ / ロール）</string>
+    <string name="compass_mode_compass">コンパス</string>
+    <string name="compass_mode_level">水準器</string>
+    <string name="level_title">高精度水準器</string>
+    <string name="level_status_flat">水平</string>
+    <string name="level_status_tilted">傾斜</string>
+    <string name="level_pitch_label">前後傾斜（ピッチ）</string>
+    <string name="level_roll_label">左右傾斜（ロール）</string>
+    <string name="level_total_tilt_label">総合傾斜</string>
+    <string name="level_zero_button">ゼロ点較正</string>
+    <string name="level_reset_button">リセット</string>
+    <string name="level_zero_active_hint">相対ゼロオフセット有効</string>
+    <string name="level_sensor_unavailable_desc">この端末では傾斜センサーを利用できません。</string>
+    <string name="cd_spirit_level">傾き %1$s を表示中の水準器</string>
+    <string name="cardinal_n">北</string>
+    <string name="cardinal_ne">北東</string>
+    <string name="cardinal_e">東</string>
+    <string name="cardinal_se">南東</string>
+    <string name="cardinal_s">南</string>
+    <string name="cardinal_sw">南西</string>
+    <string name="cardinal_w">西</string>
+    <string name="cardinal_nw">北西</string>
+
+    <!-- Settings -->
+    <string name="settings_title">設定</string>
+    <string name="settings_appearance_section">外観</string>
+    <string name="theme_mode_label">テーマモード</string>
+    <string name="theme_system">システム</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="theme_style_label">テーマスタイル</string>
+    <string name="theme_style_one_ui">One UI 9</string>
+    <string name="theme_style_material_you">Material You</string>
+    <string name="theme_style_one_ui_desc">Samsung One UI 9 スタイル：すりガラス風フローティングナビと高コントラスト AMOLED カード。</string>
+    <string name="theme_style_material_you_desc">壁紙から抽出した Google Material You (Monet) ダイナミックカラー（Android 12+）。</string>
+    <string name="settings_language_section">言語</string>
+    <string name="language_system">システム設定</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zh_tw">繁體中文</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_es">Español</string>
+    <string name="language_ar">العربية</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_pt">Português</string>
+    <string name="language_it">Italiano</string>
+    <string name="settings_units_section">計測単位</string>
+    <string name="speed_unit_label">速度の単位</string>
+    <string name="altitude_unit_label">高度の単位</string>
+    <string name="coordinate_format_label">座標形式</string>
+    <string name="coord_dd_full">十進数 (DD)</string>
+    <string name="coord_dms_full">度分秒 (DMS)</string>
+    <string name="settings_tracking_section">位置情報と画面</string>
+    <string name="keep_screen_on_label">画面を常時オンにする</string>
+    <string name="keep_screen_on_desc">ダッシュボード表示中の画面自動消灯を防止します。</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_speedometer">速度計 %1$s</string>
+    <string name="cd_compass">コンパス %1$s</string>
+    <string name="cd_altitude_chart">高度推移グラフ</string>
+    <string name="cd_copy_coords">座標をコピー</string>
+    <string name="cd_reset_trip">トリップ統計をリセット</string>
+
+    <!-- Weather -->
+    <string name="weather_title">天気</string>
+    <string name="weather_today_label">今日の天気</string>
+    <string name="weather_current_location">現在地</string>
+    <string name="weather_temporary_city_badge">一時表示 · 保存されません</string>
+    <string name="weather_back_to_gps">現在地へ戻る</string>
+    <string name="weather_search_hint">都市を検索（一時表示）…</string>
+    <string name="weather_search_button">検索</string>
+    <string name="weather_searching_cities">都市を検索中…</string>
+    <string name="weather_no_cities_found">該当する都市が見つかりません</string>
+    <string name="weather_feels_like">体感 %1$s</string>
+    <string name="weather_high_low">最高 %1$s  最低 %2$s</string>
+    <string name="weather_humidity_label">湿度</string>
+    <string name="weather_wind_label">風速</string>
+    <string name="weather_uv_label">UV指数</string>
+    <string name="weather_pressure_label">気圧</string>
+    <string name="weather_sunrise_sunset">日の出 / 日の入り</string>
+    <string name="weather_hourly_title">時間別推移</string>
+    <string name="weather_hourly_subtitle">今後24時間</string>
+    <string name="weather_daily_title">週間・長期予報</string>
+    <string name="weather_days_count">%1$d 日間</string>
+    <string name="weather_days_range_hint">範囲：15〜40日間</string>
+    <string name="weather_today_day">今日</string>
+    <string name="weather_extended_outlook_badge">長期見通し（17日目以降）</string>
+    <string name="weather_loading">最新の天気を取得中…</string>
+    <string name="weather_error_fetch">天気データを読み込めませんでした。接続を確認して再試行してください。</string>
+    <string name="weather_retry">再試行</string>
+    <string name="weather_need_location_title">位置情報または都市が必要です</string>
+    <string name="weather_need_location_desc">現在地の天気を見るには位置情報を有効にするか、上から都市を検索してください。</string>
+    <string name="weather_temp_unit_label">温度単位</string>
+    <string name="cd_refresh_weather">天気を更新</string>
+    <string name="cd_search_city">都市を検索</string>
+    <string name="cd_clear_search">検索をクリア</string>
+
+    <!-- WMO Weather Conditions -->
+    <string name="wmo_clear">快晴</string>
+    <string name="wmo_mainly_clear">おおむね晴れ</string>
+    <string name="wmo_partly_cloudy">一部曇り</string>
+    <string name="wmo_overcast">曇り</string>
+    <string name="wmo_fog">霧</string>
+    <string name="wmo_drizzle">霧雨</string>
+    <string name="wmo_freezing_drizzle">着氷性霧雨</string>
+    <string name="wmo_rain_light">小雨</string>
+    <string name="wmo_rain_moderate">雨</string>
+    <string name="wmo_rain_heavy">大雨</string>
+    <string name="wmo_freezing_rain">着氷性の雨</string>
+    <string name="wmo_snow_light">小雪</string>
+    <string name="wmo_snow_moderate">雪</string>
+    <string name="wmo_snow_heavy">大雪</string>
+    <string name="wmo_showers">にわか雨</string>
+    <string name="wmo_snow_showers">にわか雪</string>
+    <string name="wmo_thunderstorm">雷雨</string>
+    <string name="wmo_unknown">変わりやすい天気</string>
+
+    <!-- Speed Range, Speed Chart & Chart Recording -->
+    <string name="speed_dial_range_label">メーター範囲</string>
+    <string name="speed_chart_title">速度推移グラフ</string>
+    <string name="speed_current_label">現在</string>
+    <string name="speed_chart_empty_hint">GPS速度データを待機中…</string>
+    <string name="speed_chart_paused_hint">グラフ記録がオフです。上のスイッチで速度記録を有効にしてください。</string>
+    <string name="altitude_chart_paused_hint">グラフ記録がオフです。上のスイッチで高度記録を有効にしてください。</string>
+    <string name="speed_scrub_hint">グラフ上をドラッグして速度点を確認</string>
+    <string name="chart_recording_label">速度・高度グラフを記録</string>
+    <string name="chart_recording_active">記録中</string>
+    <string name="chart_recording_paused">停止中</string>
+    <string name="cd_speed_chart">速度推移グラフ</string>
+
+    <!-- Environment Sensors (Decibel, Barometer, Thermometer) -->
+    <string name="env_sensors_title">環境センサー</string>
+    <string name="decibel_label">騒音計</string>
+    <string name="barometer_label">気圧計</string>
+    <string name="thermometer_label">温度計</string>
+    <string name="sensor_not_supported">非対応</string>
+    <string name="sensor_reading">計測中…</string>
+    <string name="decibel_unit">dB</string>
+    <string name="barometer_unit">hPa</string>
+    <string name="decibel_grant_mic">マイクを許可</string>
+    <string name="decibel_mic_denied">マイク権限が必要です</string>
+    <string name="decibel_level_quiet">静か</string>
+    <string name="decibel_level_normal">標準</string>
+    <string name="decibel_level_loud">大きめ</string>
+    <string name="decibel_level_very_loud">非常に大きい</string>
+</resources>

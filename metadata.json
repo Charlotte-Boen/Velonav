@@ -1,0 +1,6 @@
+{
+  "name": "Coordinates",
+  "description": "Material Design 3 GPS speedometer, altitude profile chart, coordinates, compass, multi-language and background location telemetry app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

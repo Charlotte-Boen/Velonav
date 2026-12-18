@@ -1,0 +1,234 @@
+<resources>
+    <string name="app_name">Coordinates</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Painel</string>
+    <string name="nav_weather">Clima</string>
+    <string name="nav_compass">Bússola</string>
+    <string name="nav_settings">Definições</string>
+
+    <!-- Units -->
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_mph">mph</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_knots">kt</string>
+    <string name="unit_meters">m</string>
+    <string name="unit_feet">ft</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+    <string name="coord_format_dd">DD</string>
+    <string name="coord_format_dms">DMS</string>
+
+    <!-- Permissions & GPS Status -->
+    <string name="permission_title">Acesso à localização necessário</string>
+    <string name="permission_description">O Coordinates precisa da permissão de localização precisa para medir velocidade, coordenadas e altitude em tempo real.</string>
+    <string name="permission_grant_button">Ativar localização</string>
+    <string name="permission_denied_hint">A permissão de localização é necessária para telemetria GPS ao vivo. Ative-a nas definições do sistema.</string>
+    <string name="open_settings">Abrir definições</string>
+    <string name="gps_searching">A procurar sinal GPS…</string>
+    <string name="gps_locked">GPS conectado</string>
+    <string name="gps_accuracy_value">±%1$s</string>
+    <string name="gps_paused">Monitorização em pausa</string>
+    <string name="weak_gps_signal_warning">Interior ou sinal de satélite fraco</string>
+
+    <!-- Background Service -->
+    <string name="bg_service_label">Serviço em segundo plano</string>
+    <string name="bg_service_active">Ativo</string>
+    <string name="bg_service_off">Desativado</string>
+    <string name="bg_service_description">Manter o registo de velocidade e altitude GPS quando a aplicação estiver em segundo plano ou com o ecrã desligado.</string>
+    <string name="bg_service_start">Iniciar 2.º plano</string>
+    <string name="bg_service_stop">Parar serviço</string>
+    <string name="notification_channel_name">Localização GPS em segundo plano</string>
+    <string name="notification_channel_desc">Mostra velocidade, altitude e coordenadas em direto durante o registo em segundo plano.</string>
+    <string name="notification_title_active">Coordinates – Registo ativo</string>
+    <string name="notification_waiting_fix">A aguardar sinal GPS…</string>
+    <string name="notification_body_format">Vel: %1$s • Alt: %2$s\n%3$s</string>
+    <string name="notification_action_stop">Parar</string>
+
+    <!-- Speedometer & Dashboard -->
+    <string name="speed_label">Velocidade atual</string>
+    <string name="max_speed_label">Vel. máxima</string>
+    <string name="avg_speed_label">Vel. média</string>
+    <string name="heading_label">Rumo</string>
+    <string name="reset_trip">Repor trajeto</string>
+    <string name="trip_reset_done">Estatísticas e gráfico de altitude limpos</string>
+
+    <!-- Coordinates -->
+    <string name="coordinates_title">Coordenadas</string>
+    <string name="latitude_label">Latitude</string>
+    <string name="longitude_label">Longitude</string>
+    <string name="altitude_label">Altitude</string>
+    <string name="course_label">Rumo GPS</string>
+    <string name="copy_coordinates">Copiar coordenadas</string>
+    <string name="coordinates_copied">Coordenadas copiadas para a área de transferência</string>
+    <string name="no_fix_placeholder">—</string>
+
+    <!-- Altitude Chart -->
+    <string name="altitude_chart_title">Perfil de altitude</string>
+    <string name="altitude_min_label">Mín</string>
+    <string name="altitude_max_label">Máx</string>
+    <string name="altitude_gain_label">Ganho</string>
+    <string name="altitude_samples_count">%1$d pts</string>
+    <string name="altitude_empty_hint">A aguardar leituras de altitude GPS…</string>
+    <string name="altitude_scrub_hint">Deslize no gráfico para inspecionar pontos</string>
+
+    <!-- Compass -->
+    <string name="compass_title">Bússola de precisão</string>
+    <string name="compass_magnetic_heading">Direção magnética</string>
+    <string name="compass_gps_course">Rumo GPS</string>
+    <string name="compass_accuracy_label">Precisão do sensor</string>
+    <string name="compass_accuracy_high">Alta</string>
+    <string name="compass_accuracy_medium">Média</string>
+    <string name="compass_accuracy_low">Baixa — Calibração necessária</string>
+    <string name="compass_accuracy_unreliable">Pouco fiável — Calibrar</string>
+    <string name="compass_accuracy_unavailable">Sem magnetómetro</string>
+    <string name="compass_calibration_tip">Mova o telemóvel em forma de 8 longe de metais ou ímanes para calibrar.</string>
+    <string name="compass_sensor_unavailable_desc">Este dispositivo não tem magnetómetro. O rumo GPS é exibido em movimento.</string>
+    <string name="compass_tilt_label">Inclinação (Incl. / Rotação)</string>
+    <string name="compass_mode_compass">Bússola</string>
+    <string name="compass_mode_level">Nível</string>
+    <string name="level_title">Nível de precisão</string>
+    <string name="level_status_flat">Nivelado</string>
+    <string name="level_status_tilted">Inclinado</string>
+    <string name="level_pitch_label">Inclinação (Frente / Trás)</string>
+    <string name="level_roll_label">Rotação (Esq. / Dir.)</string>
+    <string name="level_total_tilt_label">Inclinação total</string>
+    <string name="level_zero_button">Calibrar zero</string>
+    <string name="level_reset_button">Repor</string>
+    <string name="level_zero_active_hint">Zero relativo ativo</string>
+    <string name="level_sensor_unavailable_desc">Sensores de orientação indisponíveis neste dispositivo.</string>
+    <string name="cd_spirit_level">Nível de bolha a indicar inclinação %1$s</string>
+    <string name="cardinal_n">N</string>
+    <string name="cardinal_ne">NE</string>
+    <string name="cardinal_e">E</string>
+    <string name="cardinal_se">SE</string>
+    <string name="cardinal_s">S</string>
+    <string name="cardinal_sw">SO</string>
+    <string name="cardinal_w">O</string>
+    <string name="cardinal_nw">NO</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Definições</string>
+    <string name="settings_appearance_section">Aparência</string>
+    <string name="theme_mode_label">Modo de tema</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Escuro</string>
+    <string name="theme_style_label">Estilo de tema</string>
+    <string name="theme_style_one_ui">One UI 9</string>
+    <string name="theme_style_material_you">Material You</string>
+    <string name="theme_style_one_ui_desc">Estilo Samsung One UI 9: barra flutuante em vidro fosco, cartões squircle luminosos e contraste AMOLED.</string>
+    <string name="theme_style_material_you_desc">Cores dinâmicas Google Material You (Monet) extraídas do fundo de ecrã (Android 12+).</string>
+    <string name="settings_language_section">Idioma</string>
+    <string name="language_system">Predefinição do sistema</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zh_tw">繁體中文</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_es">Español</string>
+    <string name="language_ar">العربية</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_pt">Português</string>
+    <string name="language_it">Italiano</string>
+    <string name="settings_units_section">Unidades de medida</string>
+    <string name="speed_unit_label">Unidade de velocidade</string>
+    <string name="altitude_unit_label">Unidade de altitude</string>
+    <string name="coordinate_format_label">Formato das coordenadas</string>
+    <string name="coord_dd_full">Decimal (DD)</string>
+    <string name="coord_dms_full">Graus Min Seg (DMS)</string>
+    <string name="settings_tracking_section">Localização e ecrã</string>
+    <string name="keep_screen_on_label">Manter ecrã ligado</string>
+    <string name="keep_screen_on_desc">Impede que o ecrã adormeça ao visualizar o painel.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_speedometer">Velocímetro a indicar %1$s</string>
+    <string name="cd_compass">Bússola apontada para %1$s</string>
+    <string name="cd_altitude_chart">Gráfico do perfil de altitude</string>
+    <string name="cd_copy_coords">Copiar coordenadas</string>
+    <string name="cd_reset_trip">Repor estatísticas do trajeto</string>
+
+    <!-- Weather -->
+    <string name="weather_title">Clima</string>
+    <string name="weather_today_label">Tempo hoje</string>
+    <string name="weather_current_location">Localização atual</string>
+    <string name="weather_temporary_city_badge">Vista temporária · Não guardada</string>
+    <string name="weather_back_to_gps">Minha localização</string>
+    <string name="weather_search_hint">Procurar cidade (vista única)…</string>
+    <string name="weather_search_button">Procurar</string>
+    <string name="weather_searching_cities">A procurar cidades…</string>
+    <string name="weather_no_cities_found">Nenhuma cidade encontrada</string>
+    <string name="weather_feels_like">Sensação %1$s</string>
+    <string name="weather_high_low">Máx %1$s  Mín %2$s</string>
+    <string name="weather_humidity_label">Humidade</string>
+    <string name="weather_wind_label">Vento</string>
+    <string name="weather_uv_label">Índice UV</string>
+    <string name="weather_pressure_label">Pressão</string>
+    <string name="weather_sunrise_sunset">Nascer / Pôr do sol</string>
+    <string name="weather_hourly_title">Tendência horária</string>
+    <string name="weather_hourly_subtitle">Próximas 24 horas</string>
+    <string name="weather_daily_title">Previsão alargada</string>
+    <string name="weather_days_count">%1$d dias</string>
+    <string name="weather_days_range_hint">Intervalo: 15–40 dias</string>
+    <string name="weather_today_day">Hoje</string>
+    <string name="weather_extended_outlook_badge">Tendência a longo prazo (Dia 17+)</string>
+    <string name="weather_loading">A carregar meteorologia…</string>
+    <string name="weather_error_fetch">Não foi possível carregar os dados meteorológicos. Verifique a ligação e tente novamente.</string>
+    <string name="weather_retry">Tentar novamente</string>
+    <string name="weather_need_location_title">Localização ou cidade necessária</string>
+    <string name="weather_need_location_desc">Ative a localização para ver o tempo local ou pesquise uma cidade acima.</string>
+    <string name="weather_temp_unit_label">Unidade de temperatura</string>
+    <string name="cd_refresh_weather">Atualizar clima</string>
+    <string name="cd_search_city">Procurar cidade</string>
+    <string name="cd_clear_search">Limpar pesquisa</string>
+
+    <!-- WMO Weather Conditions -->
+    <string name="wmo_clear">Céu limpo</string>
+    <string name="wmo_mainly_clear">Pouco nublado</string>
+    <string name="wmo_partly_cloudy">Parcialmente nublado</string>
+    <string name="wmo_overcast">Encoberto</string>
+    <string name="wmo_fog">Nevoeiro</string>
+    <string name="wmo_drizzle">Chuvisco</string>
+    <string name="wmo_freezing_drizzle">Chuvisco gelado</string>
+    <string name="wmo_rain_light">Chuva fraca</string>
+    <string name="wmo_rain_moderate">Chuva moderada</string>
+    <string name="wmo_rain_heavy">Chuva forte</string>
+    <string name="wmo_freezing_rain">Chuva gelada</string>
+    <string name="wmo_snow_light">Neve fraca</string>
+    <string name="wmo_snow_moderate">Neve</string>
+    <string name="wmo_snow_heavy">Neve forte</string>
+    <string name="wmo_showers">Aguaceiros</string>
+    <string name="wmo_snow_showers">Aguaceiros de neve</string>
+    <string name="wmo_thunderstorm">Trovoada</string>
+    <string name="wmo_unknown">Variável</string>
+
+    <!-- Speed Range, Speed Chart & Chart Recording -->
+    <string name="speed_dial_range_label">Escala do velocímetro</string>
+    <string name="speed_chart_title">Perfil de velocidade</string>
+    <string name="speed_current_label">Atual</string>
+    <string name="speed_chart_empty_hint">A aguardar leituras de velocidade GPS…</string>
+    <string name="speed_chart_paused_hint">O registo de gráfico está desligado. Ative acima para gravar velocidade.</string>
+    <string name="altitude_chart_paused_hint">O registo de gráfico está desligado. Ative acima para gravar altitude.</string>
+    <string name="speed_scrub_hint">Deslize no gráfico para inspecionar velocidade</string>
+    <string name="chart_recording_label">Gravar gráficos de velocidade e altitude</string>
+    <string name="chart_recording_active">A gravar</string>
+    <string name="chart_recording_paused">Em pausa</string>
+    <string name="cd_speed_chart">Gráfico de velocidade</string>
+
+    <!-- Environment Sensors (Decibel, Barometer, Thermometer) -->
+    <string name="env_sensors_title">Sensores ambientais</string>
+    <string name="decibel_label">Decibelímetro</string>
+    <string name="barometer_label">Barómetro</string>
+    <string name="thermometer_label">Termómetro</string>
+    <string name="sensor_not_supported">Não suportado</string>
+    <string name="sensor_reading">A ler…</string>
+    <string name="decibel_unit">dB</string>
+    <string name="barometer_unit">hPa</string>
+    <string name="decibel_grant_mic">Ativar microfone</string>
+    <string name="decibel_mic_denied">Microfone necessário</string>
+    <string name="decibel_level_quiet">Silencioso</string>
+    <string name="decibel_level_normal">Moderado</string>
+    <string name="decibel_level_loud">Alto</string>
+    <string name="decibel_level_very_loud">Muito alto</string>
+</resources>

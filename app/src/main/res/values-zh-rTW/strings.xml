@@ -1,0 +1,234 @@
+<resources>
+    <string name="app_name">Coordinates</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">儀表板</string>
+    <string name="nav_weather">天氣</string>
+    <string name="nav_compass">指南針</string>
+    <string name="nav_settings">設定</string>
+
+    <!-- Units -->
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_mph">mph</string>
+    <string name="unit_ms">m/s</string>
+    <string name="unit_knots">節</string>
+    <string name="unit_meters">公尺</string>
+    <string name="unit_feet">英尺</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+    <string name="coord_format_dd">十進制</string>
+    <string name="coord_format_dms">度分秒</string>
+
+    <!-- Permissions & GPS Status -->
+    <string name="permission_title">需要定位權限</string>
+    <string name="permission_description">Coordinates 需要精確位置權限以即時測量您的速度、經緯度座標與海拔高度。</string>
+    <string name="permission_grant_button">授予位置權限</string>
+    <string name="permission_denied_hint">需要位置權限才能取得即時 GPS 遙測資料，請在系統設定中開啟。</string>
+    <string name="open_settings">開啟設定</string>
+    <string name="gps_searching">正在搜尋 GPS 訊號…</string>
+    <string name="gps_locked">GPS 已定位</string>
+    <string name="gps_accuracy_value">±%1$s</string>
+    <string name="gps_paused">定位已暫停</string>
+    <string name="weak_gps_signal_warning">室內或衛星訊號微弱</string>
+
+    <!-- Background Service -->
+    <string name="bg_service_label">背景定位服務</string>
+    <string name="bg_service_active">背景執行中</string>
+    <string name="bg_service_off">背景已關閉</string>
+    <string name="bg_service_description">當應用程式切換至背景或關閉螢幕時，繼續在背景持續追蹤速度與海拔變化。</string>
+    <string name="bg_service_start">開啟背景定位</string>
+    <string name="bg_service_stop">停止背景定位</string>
+    <string name="notification_channel_name">背景定位服務</string>
+    <string name="notification_channel_desc">在背景持續定位時即時顯示速度、海拔與經緯度。</string>
+    <string name="notification_title_active">Coordinates 背景定位執行中</string>
+    <string name="notification_waiting_fix">正在等待 GPS 訊號…</string>
+    <string name="notification_body_format">速度: %1$s • 海拔: %2$s\n%3$s</string>
+    <string name="notification_action_stop">停止</string>
+
+    <!-- Speedometer & Dashboard -->
+    <string name="speed_label">目前速度</string>
+    <string name="max_speed_label">最高速度</string>
+    <string name="avg_speed_label">平均速度</string>
+    <string name="heading_label">航向</string>
+    <string name="reset_trip">重設行程</string>
+    <string name="trip_reset_done">行程資料與海拔圖表已清除</string>
+
+    <!-- Coordinates -->
+    <string name="coordinates_title">經緯度座標</string>
+    <string name="latitude_label">緯度</string>
+    <string name="longitude_label">經度</string>
+    <string name="altitude_label">目前海拔</string>
+    <string name="course_label">GPS 航向角</string>
+    <string name="copy_coordinates">複製座標</string>
+    <string name="coordinates_copied">經緯度座標已複製到剪貼簿</string>
+    <string name="no_fix_placeholder">—</string>
+
+    <!-- Altitude Chart -->
+    <string name="altitude_chart_title">海拔變化圖表</string>
+    <string name="altitude_min_label">最低</string>
+    <string name="altitude_max_label">最高</string>
+    <string name="altitude_gain_label">累計爬升</string>
+    <string name="altitude_samples_count">%1$d 個點</string>
+    <string name="altitude_empty_hint">正在等待 GPS 海拔取樣資料…</string>
+    <string name="altitude_scrub_hint">在圖表上滑動可檢視各時間點海拔</string>
+
+    <!-- Compass -->
+    <string name="compass_title">高精度指南針</string>
+    <string name="compass_magnetic_heading">磁北方位角</string>
+    <string name="compass_gps_course">GPS 行進航向</string>
+    <string name="compass_accuracy_label">感測器精度</string>
+    <string name="compass_accuracy_high">高</string>
+    <string name="compass_accuracy_medium">中</string>
+    <string name="compass_accuracy_low">低 — 建議校準</string>
+    <string name="compass_accuracy_unreliable">不可靠 — 請校準</string>
+    <string name="compass_accuracy_unavailable">無磁力計感測器</string>
+    <string name="compass_calibration_tip">請遠離金屬或磁鐵，手持手機呈「8」字形揮動以校準指南針。</string>
+    <string name="compass_sensor_unavailable_desc">此裝置未配備磁力計感測器，移動時將顯示 GPS 行進航向。</string>
+    <string name="compass_tilt_label">傾角（俯仰 / 橫滾）</string>
+    <string name="compass_mode_compass">指南針</string>
+    <string name="compass_mode_level">水平儀</string>
+    <string name="level_title">高精度水平儀</string>
+    <string name="level_status_flat">已水平</string>
+    <string name="level_status_tilted">傾斜中</string>
+    <string name="level_pitch_label">俯仰角（前後）</string>
+    <string name="level_roll_label">橫滾角（左右）</string>
+    <string name="level_total_tilt_label">綜合傾角</string>
+    <string name="level_zero_button">歸零校準</string>
+    <string name="level_reset_button">恢復基準</string>
+    <string name="level_zero_active_hint">已啟用相對歸零基準</string>
+    <string name="level_sensor_unavailable_desc">此裝置未偵測到傾角感測器，無法使用水平儀。</string>
+    <string name="cd_spirit_level">水平儀，目前傾角 %1$s</string>
+    <string name="cardinal_n">北</string>
+    <string name="cardinal_ne">東北</string>
+    <string name="cardinal_e">東</string>
+    <string name="cardinal_se">東南</string>
+    <string name="cardinal_s">南</string>
+    <string name="cardinal_sw">西南</string>
+    <string name="cardinal_w">西</string>
+    <string name="cardinal_nw">西北</string>
+
+    <!-- Settings -->
+    <string name="settings_title">偏好設定</string>
+    <string name="settings_appearance_section">外觀顯示</string>
+    <string name="theme_mode_label">深色模式</string>
+    <string name="theme_system">跟隨系統</string>
+    <string name="theme_light">淺色</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_style_label">主題風格</string>
+    <string name="theme_style_one_ui">One UI 9</string>
+    <string name="theme_style_material_you">莫奈取色</string>
+    <string name="theme_style_one_ui_desc">Samsung One UI 9 質感：懸浮玻璃膠囊導覽、微光磨砂圓角卡片與深邃 AMOLED 層次。</string>
+    <string name="theme_style_material_you_desc">Google Material You 莫奈動態取色，自動跟隨系統桌布產生和諧色調（Android 12+）。</string>
+    <string name="settings_language_section">語言設定</string>
+    <string name="language_system">跟隨系統</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zh_tw">繁體中文</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_es">Español</string>
+    <string name="language_ar">العربية</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_pt">Português</string>
+    <string name="language_it">Italiano</string>
+    <string name="settings_units_section">計量單位</string>
+    <string name="speed_unit_label">速度單位</string>
+    <string name="altitude_unit_label">海拔單位</string>
+    <string name="coordinate_format_label">座標格式</string>
+    <string name="coord_dd_full">十進制度 (DD)</string>
+    <string name="coord_dms_full">度分秒 (DMS)</string>
+    <string name="settings_tracking_section">定位與螢幕</string>
+    <string name="keep_screen_on_label">保持螢幕常亮</string>
+    <string name="keep_screen_on_desc">在檢視儀表板時防止螢幕自動休眠。</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_speedometer">速度儀表板，目前速度 %1$s</string>
+    <string name="cd_compass">指南針錶盤，指向 %1$s</string>
+    <string name="cd_altitude_chart">海拔變化趨勢圖表</string>
+    <string name="cd_copy_coords">複製經緯度座標</string>
+    <string name="cd_reset_trip">重設行程統計</string>
+
+    <!-- Weather -->
+    <string name="weather_title">即時天氣</string>
+    <string name="weather_today_label">今日天氣</string>
+    <string name="weather_current_location">目前位置</string>
+    <string name="weather_temporary_city_badge">單次檢視 · 不儲存城市</string>
+    <string name="weather_back_to_gps">返回定位</string>
+    <string name="weather_search_hint">輸入城市名稱單次檢視…</string>
+    <string name="weather_search_button">搜尋</string>
+    <string name="weather_searching_cities">正在搜尋城市…</string>
+    <string name="weather_no_cities_found">找不到相符的城市</string>
+    <string name="weather_feels_like">體感 %1$s</string>
+    <string name="weather_high_low">最高 %1$s  最低 %2$s</string>
+    <string name="weather_humidity_label">濕度</string>
+    <string name="weather_wind_label">風速</string>
+    <string name="weather_uv_label">紫外線</string>
+    <string name="weather_pressure_label">氣壓</string>
+    <string name="weather_sunrise_sunset">日出 / 日落</string>
+    <string name="weather_hourly_title">每小時趨勢</string>
+    <string name="weather_hourly_subtitle">未來 24 小時</string>
+    <string name="weather_daily_title">未來天氣預報</string>
+    <string name="weather_days_count">%1$d 天</string>
+    <string name="weather_days_range_hint">範圍：15–40 天</string>
+    <string name="weather_today_day">今天</string>
+    <string name="weather_extended_outlook_badge">中長期趨勢展望（第 17 天起）</string>
+    <string name="weather_loading">正在取得即時天氣…</string>
+    <string name="weather_error_fetch">無法取得天氣資料，請檢查網路連線後重試。</string>
+    <string name="weather_retry">重試</string>
+    <string name="weather_need_location_title">需要位置或選擇城市</string>
+    <string name="weather_need_location_desc">開啟定位權限以優先查看所在位置天氣，或直接在上方輸入城市進行單次檢視。</string>
+    <string name="weather_temp_unit_label">溫度單位</string>
+    <string name="cd_refresh_weather">重新整理天氣</string>
+    <string name="cd_search_city">搜尋城市</string>
+    <string name="cd_clear_search">清除搜尋</string>
+
+    <!-- WMO Weather Conditions -->
+    <string name="wmo_clear">晴朗</string>
+    <string name="wmo_mainly_clear">大致晴朗</string>
+    <string name="wmo_partly_cloudy">多雲</string>
+    <string name="wmo_overcast">陰天</string>
+    <string name="wmo_fog">有霧</string>
+    <string name="wmo_drizzle">毛毛雨</string>
+    <string name="wmo_freezing_drizzle">凍毛毛雨</string>
+    <string name="wmo_rain_light">小雨</string>
+    <string name="wmo_rain_moderate">中雨</string>
+    <string name="wmo_rain_heavy">大雨</string>
+    <string name="wmo_freezing_rain">凍雨</string>
+    <string name="wmo_snow_light">小雪</string>
+    <string name="wmo_snow_moderate">降雪</string>
+    <string name="wmo_snow_heavy">大雪</string>
+    <string name="wmo_showers">陣雨</string>
+    <string name="wmo_snow_showers">陣雪</string>
+    <string name="wmo_thunderstorm">雷陣雨</string>
+    <string name="wmo_unknown">多變</string>
+
+    <!-- Speed Range, Speed Chart & Chart Recording -->
+    <string name="speed_dial_range_label">錶盤量程</string>
+    <string name="speed_chart_title">速度變化圖表</string>
+    <string name="speed_current_label">目前</string>
+    <string name="speed_chart_empty_hint">正在等待 GPS 速度取樣資料…</string>
+    <string name="speed_chart_paused_hint">圖表記錄已關閉，開啟上方開關即可記錄速度變化。</string>
+    <string name="altitude_chart_paused_hint">圖表記錄已關閉，開啟上方開關即可記錄海拔變化。</string>
+    <string name="speed_scrub_hint">在圖表上滑動可檢視各時間點速度</string>
+    <string name="chart_recording_label">記錄速度與海拔變化圖表</string>
+    <string name="chart_recording_active">記錄中</string>
+    <string name="chart_recording_paused">已暫停</string>
+    <string name="cd_speed_chart">速度變化趨勢圖表</string>
+
+    <!-- Environment Sensors (Decibel, Barometer, Thermometer) -->
+    <string name="env_sensors_title">環境感測器</string>
+    <string name="decibel_label">分貝儀</string>
+    <string name="barometer_label">氣壓計</string>
+    <string name="thermometer_label">溫度計</string>
+    <string name="sensor_not_supported">裝置不支援</string>
+    <string name="sensor_reading">讀取中…</string>
+    <string name="decibel_unit">dB</string>
+    <string name="barometer_unit">hPa</string>
+    <string name="decibel_grant_mic">點擊授權麥克風</string>
+    <string name="decibel_mic_denied">需要麥克風權限</string>
+    <string name="decibel_level_quiet">安靜</string>
+    <string name="decibel_level_normal">適中</string>
+    <string name="decibel_level_loud">偏吵</string>
+    <string name="decibel_level_very_loud">高分貝</string>
+</resources>

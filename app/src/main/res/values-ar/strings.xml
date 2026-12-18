@@ -1,0 +1,234 @@
+<resources>
+    <string name="app_name">Coordinates</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">لوحة القيادة</string>
+    <string name="nav_weather">الطقس</string>
+    <string name="nav_compass">البوصلة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Units -->
+    <string name="unit_kmh">كم/س</string>
+    <string name="unit_mph">ميل/س</string>
+    <string name="unit_ms">م/ث</string>
+    <string name="unit_knots">عقدة</string>
+    <string name="unit_meters">م</string>
+    <string name="unit_feet">قدم</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_fahrenheit">°F</string>
+    <string name="coord_format_dd">DD</string>
+    <string name="coord_format_dms">DMS</string>
+
+    <!-- Permissions & GPS Status -->
+    <string name="permission_title">مطلوب إذن الموقع</string>
+    <string name="permission_description">يحتاج Coordinates إلى إذن الموقع الدقيق لقياس السرعة والإحداثيات والارتفاع في الوقت الفعلي.</string>
+    <string name="permission_grant_button">تفعيل الموقع</string>
+    <string name="permission_denied_hint">إذن الموقع مطلوب لبيانات GPS المباشرة. يمكنك منحه من إعدادات النظام.</string>
+    <string name="open_settings">فتح الإعدادات</string>
+    <string name="gps_searching">جارٍ البحث عن إشارة GPS…</string>
+    <string name="gps_locked">تم تحديد GPS</string>
+    <string name="gps_accuracy_value">±%1$s</string>
+    <string name="gps_paused">التتبع متوقف مؤقتاً</string>
+    <string name="weak_gps_signal_warning">داخل المبنى أو إشارة الأقمار ضعيفة</string>
+
+    <!-- Background Service -->
+    <string name="bg_service_label">الخدمة في الخلفية</string>
+    <string name="bg_service_active">نشط بالخلفية</string>
+    <string name="bg_service_off">متوقف</string>
+    <string name="bg_service_description">استمرار تتبع السرعة والارتفاع عبر GPS عندما يكون التطبيق في الخلفية أو الشاشة مغلقة.</string>
+    <string name="bg_service_start">بدء الخلفية</string>
+    <string name="bg_service_stop">إيقاف الخلفية</string>
+    <string name="notification_channel_name">تتبع الموقع في الخلفية</string>
+    <string name="notification_channel_desc">يعرض السرعة والارتفاع والإحداثيات مباشرة أثناء التتبع في الخلفية.</string>
+    <string name="notification_title_active">Coordinates – التتبع نشط</string>
+    <string name="notification_waiting_fix">في انتظار إشارة GPS…</string>
+    <string name="notification_body_format">السرعة: %1$s • الارتفاع: %2$s\n%3$s</string>
+    <string name="notification_action_stop">إيقاف</string>
+
+    <!-- Speedometer & Dashboard -->
+    <string name="speed_label">السرعة الحالية</string>
+    <string name="max_speed_label">أقصى سرعة</string>
+    <string name="avg_speed_label">متوسط السرعة</string>
+    <string name="heading_label">الاتجاه</string>
+    <string name="reset_trip">إعادة تعيين</string>
+    <string name="trip_reset_done">تم مسح إحصائيات الرحلة ومخطط الارتفاع</string>
+
+    <!-- Coordinates -->
+    <string name="coordinates_title">الإحداثيات</string>
+    <string name="latitude_label">خط العرض</string>
+    <string name="longitude_label">خط الطول</string>
+    <string name="altitude_label">الارتفاع</string>
+    <string name="course_label">اتجاه GPS</string>
+    <string name="copy_coordinates">نسخ الإحداثيات</string>
+    <string name="coordinates_copied">تم نسخ الإحداثيات إلى الحافظة</string>
+    <string name="no_fix_placeholder">—</string>
+
+    <!-- Altitude Chart -->
+    <string name="altitude_chart_title">مخطط الارتفاع</string>
+    <string name="altitude_min_label">الأدنى</string>
+    <string name="altitude_max_label">الأعلى</string>
+    <string name="altitude_gain_label">الصعود</string>
+    <string name="altitude_samples_count">%1$d نقطة</string>
+    <string name="altitude_empty_hint">في انتظار قراءات ارتفاع GPS…</string>
+    <string name="altitude_scrub_hint">اسحب على المخطط لعرض النقاط</string>
+
+    <!-- Compass -->
+    <string name="compass_title">بوصلة دقيقة</string>
+    <string name="compass_magnetic_heading">الاتجاه المغناطيسي</string>
+    <string name="compass_gps_course">اتجاه GPS</string>
+    <string name="compass_accuracy_label">دقة المستشعر</string>
+    <string name="compass_accuracy_high">عالية</string>
+    <string name="compass_accuracy_medium">متوسطة</string>
+    <string name="compass_accuracy_low">منخفضة — تحتاج معايرة</string>
+    <string name="compass_accuracy_unreliable">غير موثوقة — عايره</string>
+    <string name="compass_accuracy_unavailable">لا يوجد مقياس مغناطيسي</string>
+    <string name="compass_calibration_tip">حرّك الهاتف بشكل رقم 8 بعيداً عن المعادن والمغناطيس لمعايرة البوصلة.</string>
+    <string name="compass_sensor_unavailable_desc">لا يحتوي الجهاز على مقياس مغناطيسي. يظهر اتجاه GPS أثناء الحركة.</string>
+    <string name="compass_tilt_label">الميل (الأمامي / الجانبي)</string>
+    <string name="compass_mode_compass">البوصلة</string>
+    <string name="compass_mode_level">ميزان التسوية</string>
+    <string name="level_title">ميزان تسوية دقيق</string>
+    <string name="level_status_flat">مستوٍ</string>
+    <string name="level_status_tilted">مائل</string>
+    <string name="level_pitch_label">الميل الطولي</string>
+    <string name="level_roll_label">الميل الجانبي</string>
+    <string name="level_total_tilt_label">إجمالي الميل</string>
+    <string name="level_zero_button">معايرة الصفر</string>
+    <string name="level_reset_button">إعادة ضبط</string>
+    <string name="level_zero_active_hint">وضع الصفر النسبي نشط</string>
+    <string name="level_sensor_unavailable_desc">مستشعرات الميل غير متوفرة على هذا الجهاز.</string>
+    <string name="cd_spirit_level">ميزان تسوية بميل %1$s</string>
+    <string name="cardinal_n">ش</string>
+    <string name="cardinal_ne">ش.ق</string>
+    <string name="cardinal_e">ق</string>
+    <string name="cardinal_se">ج.ق</string>
+    <string name="cardinal_s">ج</string>
+    <string name="cardinal_sw">ج.غ</string>
+    <string name="cardinal_w">غ</string>
+    <string name="cardinal_nw">ش.غ</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance_section">المظهر</string>
+    <string name="theme_mode_label">وضع المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_style_label">نمط السمة</string>
+    <string name="theme_style_one_ui">One UI 9</string>
+    <string name="theme_style_material_you">Material You</string>
+    <string name="theme_style_one_ui_desc">تصميم Samsung One UI 9: شريط عائم زجاجي، بطاقات دائرية متدرجة وتباين AMOLED.</string>
+    <string name="theme_style_material_you_desc">ألوان Material You (Monet) الديناميكية المستخرجة من الخلفية (Android 12+).</string>
+    <string name="settings_language_section">اللغة</string>
+    <string name="language_system">افتراضي النظام</string>
+    <string name="language_en">English</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zh_tw">繁體中文</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_es">Español</string>
+    <string name="language_ar">العربية</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_pt">Português</string>
+    <string name="language_it">Italiano</string>
+    <string name="settings_units_section">وحدات القياس</string>
+    <string name="speed_unit_label">وحدة السرعة</string>
+    <string name="altitude_unit_label">وحدة الارتفاع</string>
+    <string name="coordinate_format_label">تنسيق الإحداثيات</string>
+    <string name="coord_dd_full">عشري (DD)</string>
+    <string name="coord_dms_full">درجات دقائق ثوانٍ (DMS)</string>
+    <string name="settings_tracking_section">الموقع والشاشة</string>
+    <string name="keep_screen_on_label">إبقاء الشاشة قيد التشغيل</string>
+    <string name="keep_screen_on_desc">منع انطفاء الشاشة أثناء عرض لوحة القيادة.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_speedometer">عداد السرعة يعرض %1$s</string>
+    <string name="cd_compass">البوصلة تشير إلى %1$s</string>
+    <string name="cd_altitude_chart">مخطط الارتفاع</string>
+    <string name="cd_copy_coords">نسخ الإحداثيات</string>
+    <string name="cd_reset_trip">إعادة تعيين إحصائيات الرحلة</string>
+
+    <!-- Weather -->
+    <string name="weather_title">الطقس</string>
+    <string name="weather_today_label">طقس اليوم</string>
+    <string name="weather_current_location">الموقع الحالي</string>
+    <string name="weather_temporary_city_badge">عرض مؤقت · غير محفوظ</string>
+    <string name="weather_back_to_gps">موقعي</string>
+    <string name="weather_search_hint">ابحث عن مدينة (عرض مؤقت)…</string>
+    <string name="weather_search_button">بحث</string>
+    <string name="weather_searching_cities">جارٍ البحث عن المدن…</string>
+    <string name="weather_no_cities_found">لم يتم العثور على مدن مطابقة</string>
+    <string name="weather_feels_like">الإحساس %1$s</string>
+    <string name="weather_high_low">عظمى %1$s  صغرى %2$s</string>
+    <string name="weather_humidity_label">الرطوبة</string>
+    <string name="weather_wind_label">الرياح</string>
+    <string name="weather_uv_label">الأشعة فوق البنفسجية</string>
+    <string name="weather_pressure_label">الضغط</string>
+    <string name="weather_sunrise_sunset">الشروق / الغروب</string>
+    <string name="weather_hourly_title">التوقعات بالساعة</string>
+    <string name="weather_hourly_subtitle">الـ 24 ساعة القادمة</string>
+    <string name="weather_daily_title">التوقعات الممتدة</string>
+    <string name="weather_days_count">%1$d يوماً</string>
+    <string name="weather_days_range_hint">النطاق: 15–40 يوماً</string>
+    <string name="weather_today_day">اليوم</string>
+    <string name="weather_extended_outlook_badge">توقعات بعيدة المدى (اليوم 17+)</string>
+    <string name="weather_loading">جارٍ تحميل الطقس المباشر…</string>
+    <string name="weather_error_fetch">تعذر تحميل بيانات الطقس. تحقق من الاتصال وأعد المحاولة.</string>
+    <string name="weather_retry">إعادة المحاولة</string>
+    <string name="weather_need_location_title">الموقع أو المدينة مطلوب</string>
+    <string name="weather_need_location_desc">فعّل الموقع لمعرفة الطقس المحلي أو ابحث عن أي مدينة أعلاه.</string>
+    <string name="weather_temp_unit_label">وحدة الحرارة</string>
+    <string name="cd_refresh_weather">تحديث الطقس</string>
+    <string name="cd_search_city">بحث عن مدينة</string>
+    <string name="cd_clear_search">مسح البحث</string>
+
+    <!-- WMO Weather Conditions -->
+    <string name="wmo_clear">سماء صافية</string>
+    <string name="wmo_mainly_clear">صافية غالباً</string>
+    <string name="wmo_partly_cloudy">غائم جزئياً</string>
+    <string name="wmo_overcast">غائم</string>
+    <string name="wmo_fog">ضباب</string>
+    <string name="wmo_drizzle">رذاذ</string>
+    <string name="wmo_freezing_drizzle">رذاذ متجمد</string>
+    <string name="wmo_rain_light">مطر خفيف</string>
+    <string name="wmo_rain_moderate">مطر متوسط</string>
+    <string name="wmo_rain_heavy">مطر غزير</string>
+    <string name="wmo_freezing_rain">مطر متجمد</string>
+    <string name="wmo_snow_light">ثلوج خفيفة</string>
+    <string name="wmo_snow_moderate">ثلوج</string>
+    <string name="wmo_snow_heavy">ثلوج كثيفة</string>
+    <string name="wmo_showers">زخات مطر</string>
+    <string name="wmo_snow_showers">زخات ثلج</string>
+    <string name="wmo_thunderstorm">عاصفة رعدية</string>
+    <string name="wmo_unknown">متغير</string>
+
+    <!-- Speed Range, Speed Chart & Chart Recording -->
+    <string name="speed_dial_range_label">نطاق العداد</string>
+    <string name="speed_chart_title">مخطط السرعة</string>
+    <string name="speed_current_label">الحالية</string>
+    <string name="speed_chart_empty_hint">في انتظار قراءات سرعة GPS…</string>
+    <string name="speed_chart_paused_hint">تسجيل المخطط متوقف. فعّله أعلاه لتسجيل السرعة.</string>
+    <string name="altitude_chart_paused_hint">تسجيل المخطط متوقف. فعّله أعلاه لتسجيل الارتفاع.</string>
+    <string name="speed_scrub_hint">اسحب على المخطط لعرض نقاط السرعة</string>
+    <string name="chart_recording_label">تسجيل مخططي السرعة والارتفاع</string>
+    <string name="chart_recording_active">جارٍ التسجيل</string>
+    <string name="chart_recording_paused">متوقف</string>
+    <string name="cd_speed_chart">مخطط السرعة</string>
+
+    <!-- Environment Sensors (Decibel, Barometer, Thermometer) -->
+    <string name="env_sensors_title">المستشعرات البيئية</string>
+    <string name="decibel_label">مقياس الضوضاء</string>
+    <string name="barometer_label">البارومتر</string>
+    <string name="thermometer_label">ميزان الحرارة</string>
+    <string name="sensor_not_supported">الجهاز لا يدعمه</string>
+    <string name="sensor_reading">جارٍ القراءة…</string>
+    <string name="decibel_unit">dB</string>
+    <string name="barometer_unit">hPa</string>
+    <string name="decibel_grant_mic">اضغط لتفعيل الميكروفون</string>
+    <string name="decibel_mic_denied">إذن الميكروفون مطلوب</string>
+    <string name="decibel_level_quiet">هادئ</string>
+    <string name="decibel_level_normal">متوسط</string>
+    <string name="decibel_level_loud">مرتفع</string>
+    <string name="decibel_level_very_loud">صاخب جداً</string>
+</resources>
