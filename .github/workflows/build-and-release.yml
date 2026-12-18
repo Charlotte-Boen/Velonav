@@ -1,0 +1,56 @@
+name: Build and Release Debug APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Build Debug APK
+        run: |
+          if [ -f "gradlew" ]; then
+            chmod +x gradlew
+            ./gradlew assembleDebug --stacktrace
+          elif [ -f "android/gradlew" ]; then
+            cd android
+            chmod +x gradlew
+            ./gradlew assembleDebug --stacktrace
+          else
+            echo "Error: gradlew not found in root or android/ directory."
+            ls -la
+            exit 1
+          fi
+
+      - name: Collect APK
+        run: |
+          mkdir -p dist-apk
+          find . -path "*/build/outputs/apk/debug/*.apk" -exec cp {} dist-apk/ \;
+          ls -la dist-apk/
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: dist-apk/*.apk
+
+      - name: Publish to GitHub Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: debug-${{ github.run_number }}
+          name: Debug Build #${{ github.run_number }}
+          files: dist-apk/*.apk
+          draft: false
+          prerelease: true
